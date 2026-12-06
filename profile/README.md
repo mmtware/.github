@@ -37,8 +37,6 @@ A universal AI agent skill manager. Discover, install, and manage skills across 
 
 ![MMTWARE public repository and language statistics](./public-stats.svg)
 
-This chart is generated from **public repositories only**. Private repositories are never included.
-
 ## 🤝 Get involved
 
 - ⭐ Star a project if you find it useful.

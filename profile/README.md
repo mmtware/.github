@@ -17,32 +17,29 @@
 
 **A universal AI agent skill manager.** Discover, install, and manage skills across Claude Code, Cursor, Gemini CLI, Windsurf, and other compatible agents.
 
-[![Stars](https://img.shields.io/github/stars/mmtware/skilldeck?style=flat-square&logo=github&label=stars)](https://github.com/mmtware/skilldeck/stargazers)
-[![Issues](https://img.shields.io/github/issues/mmtware/skilldeck?style=flat-square&logo=github&label=issues)](https://github.com/mmtware/skilldeck/issues)
-[![Last commit](https://img.shields.io/github/last-commit/mmtware/skilldeck?style=flat-square&logo=github&label=updated)](https://github.com/mmtware/skilldeck/commits/main)
+<div align="center">
+  <a href="https://github.com/mmtware/skilldeck/stargazers"><img src="https://img.shields.io/github/stars/mmtware/skilldeck?style=for-the-badge&logo=github&label=Stars&color=2563eb" alt="SkillDeck stars" /></a>
+  <a href="https://github.com/mmtware/skilldeck/issues"><img src="https://img.shields.io/github/issues/mmtware/skilldeck?style=for-the-badge&logo=github&label=Issues&color=0891b2" alt="SkillDeck issues" /></a>
+  <a href="https://github.com/mmtware/skilldeck"><img src="https://img.shields.io/badge/Project-SkillDeck-111827?style=for-the-badge&logo=github" alt="SkillDeck repository" /></a>
+</div>
 
 ## 📊 At a glance
 
 <div align="center">
-  <a href="https://github.com/mmtware?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=mmtware&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="MMTWARE GitHub statistics" />
-  </a>
-  <a href="https://github.com/mmtware?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mmtware&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages in public repositories" />
-  </a>
+  <a href="https://github.com/orgs/mmtware/repositories"><img src="https://img.shields.io/badge/Repositories-5-2563eb?style=for-the-badge&logo=github" alt="5 repositories" /></a>
+  <a href="https://github.com/mmtware/skilldeck"><img src="https://img.shields.io/badge/Featured-SkillDeck-0891b2?style=for-the-badge&logo=github" alt="Featured project" /></a>
+  <a href="https://github.com/mmtware/giftcardshop-ui"><img src="https://img.shields.io/badge/JavaScript-giftcardshop--ui-f7df1e?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript repository" /></a>
+  <a href="https://github.com/mmtware/giftcardshop-api"><img src="https://img.shields.io/badge/Ruby-giftcardshop--api-CC342D?style=for-the-badge&logo=ruby&logoColor=ffffff" alt="Ruby repository" /></a>
 </div>
+
+## 🧰 Our stack
 
 <div align="center">
-  <a href="https://github.com/mmtware/skilldeck">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mmtware&repo=skilldeck&hide_border=true&theme=tokyonight" alt="SkillDeck repository card" />
-  </a>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=ffffff" alt="Ruby" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffffff" alt="Python" />
+  <img src="https://img.shields.io/badge/AI%20Agent%20Tools-2563EB?style=for-the-badge&logo=openai&logoColor=ffffff" alt="AI agent tools" />
 </div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mmtware&style=flat-square&color=2563eb&label=profile%20views" alt="Profile views counter" />
-</p>
-
-> Stats and visitor counts are provided by community-hosted services and may occasionally be unavailable or delayed.
 
 ## 🤝 Get involved
 

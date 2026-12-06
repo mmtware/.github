@@ -1,6 +1,5 @@
 <div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563eb,100:06b6d4&height=190&section=header&text=MMTWARE&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Useful%20software.%20Thoughtful%20tools.&descAlignY=58&descSize=17" alt="MMTWARE banner" />
+ <img src="https://capsule-render.vercel.app/api?type=venom&color=0:09090b,50:581c87,100:0891b2&height=200&section=header&text=MMTWARE&fontSize=56&fontColor=67e8f9&animation=twinkling&fontAlignY=38&desc=Useful%20software.%20Thoughtful%20tools.&descAlignY=62&descSize=17" alt="MMTWARE" />
 
 **Practical software and tools that make everyday work simpler.**
 
